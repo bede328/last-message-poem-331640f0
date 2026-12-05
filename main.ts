@@ -1,3 +1,8 @@
+// Output contract: this program writes the finished poem to
+// /output/entry.txt as UTF-8 text with no trailing newline.
+// The poem must stay within the competition gate of 1-1000
+// characters; the length check below fails loudly before any
+// file is written if the gate is ever violated.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // "Still Saved as Dad" — a poem about the last message never sent:
